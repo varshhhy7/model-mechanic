@@ -5,8 +5,8 @@ internals, architectures, training, inference, evaluation, and post-training.
 
 ## Execution
 
-Code is written in VS Code.
-Dataset preparation, training, and evaluation run on Kaggle.
+Code is written in VS Code. Notebook cells execute on Google Colab through Google's official Colab extension for VS Code.
+Dataset preparation, training, and evaluation use the remote Colab runtime.
 
 ## Status
 
