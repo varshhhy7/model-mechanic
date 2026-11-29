@@ -1,0 +1,22 @@
+﻿# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.ppk
+.aws/
+.ssh/
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Downloaded data and generated artifacts
+data/raw/
+data/cache/
+checkpoints/
+outputs/
+wandb/
