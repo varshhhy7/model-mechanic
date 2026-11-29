@@ -15,6 +15,18 @@ The setup installs the datasets package only if it is missing. It uses the PyTor
 
 ## Validation status
 
-The notebook has not yet been executed on the user's Kaggle account. Local validation covers notebook structure and Python syntax only. GPU and dataset access remain unverified until the notebook completes on Kaggle.
+Verified on Kaggle on 29 November 2026 using repository commit `9068056056a9bbf987a3fd44fcc5d3059cbc47ef`:
+
+- Notebook: https://www.kaggle.com/code/manivarshith2/model-mechanic
+- Private notebook, T4 x2 accelerator selected, Internet enabled.
+- The check used GPU 0: Tesla T4, reporting 14.56 GiB of device memory.
+- Python 3.13.16; PyTorch 2.11.0+cu130.
+- GPU matrix calculation passed; all 22 experiment directories were found.
+- Loaded 32 SST-2 training examples with negative/positive labels.
+- Final output: `SETUP PASSED`; no model training performed.
+- Version 1 saved successfully with outputs, named `Setup verified: GPU, repository, SST-2`.
+- The draft session was stopped after verification; its editor status returned to off.
+
+This validates environment setup and dataset access only. It does not validate an experiment implementation or establish training performance. The notebook's saved output contains `model-mechanic-setup/setup-report.json` with the detailed environment and dataset record.
 
 `kaggle_runner.py` remains an empty placeholder for the later experiment launcher.
